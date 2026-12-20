@@ -1,0 +1,113 @@
+{
+  "team": { "id": "21", "abbreviation": "PHI", "displayName": "Philadelphia Eagles" },
+  "athletes": [
+    {
+      "id": "4040715",
+      "fullName": "Jalen Hurts",
+      "displayName": "Jalen Hurts",
+      "position": { "abbreviation": "QB", "name": "Quarterback" },
+      "jersey": "1",
+      "height": 73,
+      "weight": 223,
+      "age": 28,
+      "experience": { "years": 6 },
+      "status": { "id": "1", "name": "Active", "type": "active" }
+    },
+    {
+      "id": "3929630",
+      "fullName": "Saquon Barkley",
+      "displayName": "Saquon Barkley",
+      "position": { "abbreviation": "RB", "name": "Running Back" },
+      "jersey": "26",
+      "height": 72,
+      "weight": 232,
+      "age": 29,
+      "experience": { "years": 8 },
+      "status": { "id": "1", "name": "Active", "type": "active" }
+    },
+    {
+      "id": "4241371",
+      "fullName": "A.J. Brown",
+      "displayName": "A.J. Brown",
+      "position": { "abbreviation": "WR", "name": "Wide Receiver" },
+      "jersey": "11",
+      "height": 73,
+      "weight": 226,
+      "age": 29,
+      "experience": { "years": 7 },
+      "status": { "id": "1", "name": "Active", "type": "active" }
+    },
+    {
+      "id": "4040774",
+      "fullName": "Dallas Goedert",
+      "displayName": "Dallas Goedert",
+      "position": { "abbreviation": "TE", "name": "Tight End" },
+      "jersey": "88",
+      "height": 77,
+      "weight": 256,
+      "age": 31,
+      "experience": { "years": 8 },
+      "status": { "id": "1", "name": "Active", "type": "active" }
+    },
+    {
+      "id": "2576414",
+      "fullName": "Lane Johnson",
+      "displayName": "Lane Johnson",
+      "position": { "abbreviation": "OT", "name": "Offensive Tackle" },
+      "jersey": "65",
+      "height": 78,
+      "weight": 325,
+      "age": 36,
+      "experience": { "years": 13 },
+      "status": { "id": "1", "name": "Active", "type": "active" }
+    },
+    {
+      "id": "4241388",
+      "fullName": "Zack Baun",
+      "displayName": "Zack Baun",
+      "position": { "abbreviation": "LB", "name": "Linebacker" },
+      "jersey": "53",
+      "height": 75,
+      "weight": 238,
+      "age": 29,
+      "experience": { "years": 6 },
+      "status": { "id": "1", "name": "Active", "type": "active" }
+    },
+    {
+      "id": "4685480",
+      "fullName": "Cooper DeJean",
+      "displayName": "Cooper DeJean",
+      "position": { "abbreviation": "CB", "name": "Cornerback" },
+      "jersey": "33",
+      "height": 72,
+      "weight": 198,
+      "age": 23,
+      "experience": { "years": 2 },
+      "status": { "id": "1", "name": "Active", "type": "active" }
+    },
+    {
+      "id": "4036137",
+      "fullName": "Reed Blankenship",
+      "displayName": "Reed Blankenship",
+      "position": { "abbreviation": "S", "name": "Safety" },
+      "jersey": "32",
+      "height": 72,
+      "weight": 204,
+      "age": 27,
+      "experience": { "years": 4 },
+      "status": { "id": "1", "name": "Active", "type": "active" }
+    },
+    {
+      "id": "3051746",
+      "fullName": "Jake Elliott",
+      "displayName": "Jake Elliott",
+      "position": { "abbreviation": "K", "name": "Kicker" },
+      "jersey": "4",
+      "height": 71,
+      "weight": 167,
+      "age": 31,
+      "experience": { "years": 9 },
+      "status": { "id": "1", "name": "Active", "type": "active" }
+    }
+  ]
+}

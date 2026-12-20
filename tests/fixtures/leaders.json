@@ -1,0 +1,62 @@
+{
+  "categories": [
+    {
+      "name": "passingLeader",
+      "displayName": "Passing Leader",
+      "abbreviation": "PYDS",
+      "leaders": [
+        {
+          "rank": 1,
+          "value": 3210.0,
+          "displayValue": "3,210 YDS",
+          "athlete": { "id": "4040715", "displayName": "Jalen Hurts" }
+        }
+      ]
+    },
+    {
+      "name": "rushingLeader",
+      "displayName": "Rushing Leader",
+      "abbreviation": "RYDS",
+      "leaders": [
+        {
+          "rank": 1,
+          "value": 1210.0,
+          "displayValue": "1,210 YDS",
+          "athlete": { "id": "3929630", "displayName": "Saquon Barkley" }
+        }
+      ]
+    },
+    {
+      "name": "receivingLeader",
+      "displayName": "Receiving Leader",
+      "abbreviation": "RECYDS",
+      "leaders": [
+        {
+          "rank": 1,
+          "value": 1020.0,
+          "displayValue": "1,020 YDS",
+          "athlete": { "id": "4241371", "displayName": "A.J. Brown" }
+        },
+        {
+          "rank": 2,
+          "value": 810.0,
+          "displayValue": "810 YDS",
+          "athlete": { "id": "4036137", "displayName": "DeVonta Smith" }
+        }
+      ]
+    },
+    {
+      "name": "sacksLeader",
+      "displayName": "Sacks Leader",
+      "abbreviation": "SACK",
+      "leaders": [
+        {
+          "rank": 1,
+          "value": 11.5,
+          "displayValue": "11.5",
+          "athlete": { "id": "4241388", "displayName": "Zack Baun" }
+        }
+      ]
+    }
+  ]
+}
