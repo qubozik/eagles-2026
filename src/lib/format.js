@@ -98,6 +98,8 @@ export function formatRecord(record) {
 
 /** Format a 0-1 win percentage as ".714" (accepts 71.4 as well). */
 export function formatWinPct(value) {
+  if (value == null || value === '') return '—';
+
   const number = Number(value);
   if (!Number.isFinite(number)) return '—';
   const normalized = number > 1 ? number / 100 : number;
