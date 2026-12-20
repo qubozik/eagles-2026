@@ -25,7 +25,7 @@ describe('News page', () => {
       expect(link.textContent).toContain(sortedNews[index].headline);
     });
 
-    expect(screen.getByText(sortedNews[0].source)).toBeInTheDocument();
+    expect(screen.getAllByText(sortedNews[0].source)).toHaveLength(sortedNews.length);
     expect(screen.getByText('Dec 18, 2026')).toBeInTheDocument();
   });
 });

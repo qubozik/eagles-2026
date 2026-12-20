@@ -53,10 +53,13 @@ describe('Injuries page', () => {
 
     const alert = await screen.findByRole('alert');
     expect(alert).toHaveTextContent(/something went wrong/i);
-    expect(screen.getByText('Latest from the injury log')).toBeInTheDocument();
+    const fallbackHeading = screen.getByText('Latest from the injury log');
+    expect(fallbackHeading).toBeInTheDocument();
+    const fallbackPanel = fallbackHeading.closest('.fallback-panel');
+    expect(fallbackPanel).not.toBeNull();
+    expect(within(fallbackPanel).getByText('A.J. Brown')).toBeInTheDocument();
     expect(
       screen.getByRole('region', { name: 'Injury history timeline' }),
     ).toBeInTheDocument();
-    expect(screen.getByText('A.J. Brown')).toBeInTheDocument();
   });
 });

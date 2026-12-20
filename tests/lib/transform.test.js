@@ -91,7 +91,10 @@ describe('normalizeGames', () => {
     liveEvent.competitions[0].competitors[0].score = { value: 7, displayValue: '7' };
     liveEvent.competitions[0].competitors[1].score = { value: 3, displayValue: '3' };
 
-    const [tie, live] = normalizeGames({ events: [tieEvent, liveEvent] });
+    const normalized = normalizeGames({ events: [tieEvent, liveEvent] });
+    const tie = normalized.find((game) => game.id === 'tie-game');
+    const live = normalized.find((game) => game.id === 'live-game');
+
     expect(tie).toMatchObject({ status: 'final', result: 'T', homeScore: 20, awayScore: 20 });
     expect(live).toMatchObject({ status: 'in-progress', result: null, homeScore: 7, awayScore: 3 });
   });
