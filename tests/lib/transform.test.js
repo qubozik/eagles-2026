@@ -91,9 +91,49 @@ describe('normalizeGames', () => {
     liveEvent.competitions[0].competitors[0].score = { value: 7, displayValue: '7' };
     liveEvent.competitions[0].competitors[1].score = { value: 3, displayValue: '3' };
 
-    const [tie, live] = normalizeGames({ events: [tieEvent, liveEvent] });
+    const normalized = normalizeGames({ events: [tieEvent, liveEvent] });
+    const tie = normalized.find((game) => game.id === 'tie-game');
+    const live = normalized.find((game) => game.id === 'live-game');
+
     expect(tie).toMatchObject({ status: 'final', result: 'T', homeScore: 20, awayScore: 20 });
     expect(live).toMatchObject({ status: 'in-progress', result: null, homeScore: 7, awayScore: 3 });
+  });
+
+  it('maps postponed and canceled statuses without scores', () => {
+    const postponedEvent = structuredClone(scheduleFixture.events[0]);
+    postponedEvent.id = 'postponed-game';
+    postponedEvent.competitions[0].status = {
+      period: 0,
+      type: { name: 'STATUS_POSTPONED', state: 'post', completed: false },
+    };
+    postponedEvent.competitions[0].competitors[0].score = { value: 10, displayValue: '10' };
+    postponedEvent.competitions[0].competitors[1].score = { value: 7, displayValue: '7' };
+
+    const canceledEvent = structuredClone(scheduleFixture.events[0]);
+    canceledEvent.id = 'canceled-game';
+    canceledEvent.competitions[0].status = {
+      period: 0,
+      type: { name: 'STATUS_CANCELED', state: 'post', completed: false },
+    };
+    canceledEvent.competitions[0].competitors[0].score = { value: 14, displayValue: '14' };
+    canceledEvent.competitions[0].competitors[1].score = { value: 0, displayValue: '0' };
+
+    const normalized = normalizeGames({ events: [postponedEvent, canceledEvent] });
+    const postponed = normalized.find((game) => game.id === 'postponed-game');
+    const canceled = normalized.find((game) => game.id === 'canceled-game');
+
+    expect(postponed).toMatchObject({
+      status: 'postponed',
+      result: null,
+      homeScore: null,
+      awayScore: null,
+    });
+    expect(canceled).toMatchObject({
+      status: 'canceled',
+      result: null,
+      homeScore: null,
+      awayScore: null,
+    });
   });
 
   it('drops events that do not involve the Eagles', () => {
@@ -186,6 +226,34 @@ describe('normalizeStandings', () => {
         winPct: 0.714,
       },
     ]);
+  });
+
+  it('counts ties as half a win in the fallback win percentage', () => {
+    const rows = normalizeStandings({
+      groups: [
+        {
+          standings: {
+            entries: [
+              {
+                team: { id: '21', abbreviation: 'PHI' },
+                stats: [
+                  { name: 'wins', value: 8 },
+                  { name: 'losses', value: 3 },
+                  { name: 'ties', value: 1 },
+                ],
+              },
+            ],
+          },
+        },
+      ],
+    });
+
+    expect(rows[0]).toMatchObject({
+      wins: 8,
+      losses: 3,
+      ties: 1,
+      winPct: 0.708,
+    });
   });
 });
 

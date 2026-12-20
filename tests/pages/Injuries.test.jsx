@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { screen, within } from '@testing-library/react';
 import Injuries from '../../src/pages/Injuries.jsx';
 import { ApiError } from '../../src/lib/api';
+import { formatDateOnly } from '../../src/lib/format';
 import injuriesFixture from '../fixtures/injuries.json';
 import injuryHistory from '../../src/data/injury-history.json';
 import { mockEspn, renderPage } from './testUtils.jsx';
@@ -38,7 +39,7 @@ describe('Injuries page', () => {
     const rows = within(timeline).getAllByRole('row');
     expect(rows).toHaveLength(sortedHistory.length + 1);
     expect(rows[1]).toHaveTextContent(sortedHistory[0].player);
-    expect(rows[1]).toHaveTextContent('Dec 18, 2026');
+    expect(rows[1]).toHaveTextContent(formatDateOnly(sortedHistory[0].date));
     expect(rows[2]).toHaveTextContent(sortedHistory[1].player);
     expect(within(timeline).getAllByRole('link').length).toBeGreaterThan(0);
 
@@ -53,10 +54,13 @@ describe('Injuries page', () => {
 
     const alert = await screen.findByRole('alert');
     expect(alert).toHaveTextContent(/something went wrong/i);
-    expect(screen.getByText('Latest from the injury log')).toBeInTheDocument();
+    const fallbackHeading = screen.getByText('Latest from the injury log');
+    expect(fallbackHeading).toBeInTheDocument();
+    const fallbackPanel = fallbackHeading.closest('.fallback-panel');
+    expect(fallbackPanel).not.toBeNull();
+    expect(within(fallbackPanel).getByText(sortedHistory[0].player)).toBeInTheDocument();
     expect(
       screen.getByRole('region', { name: 'Injury history timeline' }),
     ).toBeInTheDocument();
-    expect(screen.getByText('A.J. Brown')).toBeInTheDocument();
   });
 });
