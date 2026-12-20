@@ -3,6 +3,7 @@ import Footer from './components/Footer';
 import Header from './components/Header';
 import SectionHeading from './components/SectionHeading';
 import Home from './pages/Home';
+import Schedule from './pages/Schedule';
 
 function NotFound() {
   return (
@@ -29,6 +30,7 @@ export default function App() {
       <main id="main-content" className="site-main" tabIndex={-1}>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/schedule" element={<Schedule />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
