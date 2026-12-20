@@ -1,0 +1,73 @@
+{
+  "name": "NFL Standings",
+  "children": [
+    {
+      "name": "NFC",
+      "children": [
+        {
+          "name": "NFC East",
+          "standings": {
+            "entries": [
+              {
+                "team": {
+                  "id": "21",
+                  "abbreviation": "PHI",
+                  "displayName": "Philadelphia Eagles",
+                  "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png", "rel": ["full", "default"] }]
+                },
+                "stats": [
+                  { "name": "wins", "value": 10.0, "displayValue": "10" },
+                  { "name": "losses", "value": 4.0, "displayValue": "4" },
+                  { "name": "ties", "value": 0.0, "displayValue": "0" },
+                  { "name": "winPercent", "value": 0.714, "displayValue": ".714" }
+                ]
+              },
+              {
+                "team": {
+                  "id": "6",
+                  "abbreviation": "DAL",
+                  "displayName": "Dallas Cowboys",
+                  "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png", "rel": ["full", "default"] }]
+                },
+                "stats": [
+                  { "name": "wins", "value": 8.0, "displayValue": "8" },
+                  { "name": "losses", "value": 6.0, "displayValue": "6" },
+                  { "name": "ties", "value": 0.0, "displayValue": "0" },
+                  { "name": "winPercent", "value": 0.571, "displayValue": ".571" }
+                ]
+              },
+              {
+                "team": {
+                  "id": "28",
+                  "abbreviation": "WSH",
+                  "displayName": "Washington Commanders",
+                  "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png", "rel": ["full", "default"] }]
+                },
+                "stats": [
+                  { "name": "wins", "value": 5.0, "displayValue": "5" },
+                  { "name": "losses", "value": 9.0, "displayValue": "9" },
+                  { "name": "ties", "value": 0.0, "displayValue": "0" },
+                  { "name": "winPercent", "value": 0.357, "displayValue": ".357" }
+                ]
+              },
+              {
+                "team": {
+                  "id": "19",
+                  "abbreviation": "NYG",
+                  "displayName": "New York Giants",
+                  "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png", "rel": ["full", "default"] }]
+                },
+                "stats": [
+                  { "name": "wins", "value": 3.0, "displayValue": "3" },
+                  { "name": "losses", "value": 11.0, "displayValue": "11" },
+                  { "name": "ties", "value": 0.0, "displayValue": "0" },
+                  { "name": "winPercent", "value": 0.214, "displayValue": ".214" }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

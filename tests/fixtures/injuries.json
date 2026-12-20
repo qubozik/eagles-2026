@@ -1,0 +1,57 @@
+{
+  "injuries": [
+    {
+      "id": "21",
+      "name": "Philadelphia Eagles",
+      "abbreviation": "PHI",
+      "injuries": [
+        {
+          "id": "inj-1",
+          "status": "Out",
+          "type": { "id": "1", "name": "Out", "description": "Out" },
+          "athlete": {
+            "id": "4040774",
+            "displayName": "Dallas Goedert",
+            "position": { "abbreviation": "TE" },
+            "team": { "id": "21", "abbreviation": "PHI" }
+          },
+          "details": { "type": "Knee", "detail": "Knee - sidelined" },
+          "updated": "2026-12-18T17:30Z"
+        },
+        {
+          "id": "inj-2",
+          "status": "Questionable",
+          "type": { "id": "2", "name": "Questionable", "description": "Questionable" },
+          "athlete": {
+            "id": "4241371",
+            "displayName": "A.J. Brown",
+            "position": { "abbreviation": "WR" },
+            "team": { "id": "21", "abbreviation": "PHI" }
+          },
+          "details": { "type": "Hamstring", "detail": "Hamstring - limited in practice" },
+          "updated": "2026-12-18T17:30Z"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Dallas Cowboys",
+      "abbreviation": "DAL",
+      "injuries": [
+        {
+          "id": "inj-3",
+          "status": "Questionable",
+          "type": { "id": "2", "name": "Questionable", "description": "Questionable" },
+          "athlete": {
+            "id": "2577417",
+            "displayName": "Dak Prescott",
+            "position": { "abbreviation": "QB" },
+            "team": { "id": "6", "abbreviation": "DAL" }
+          },
+          "details": { "type": "Hamstring", "detail": "Hamstring - limited" },
+          "updated": "2026-12-18T17:30Z"
+        }
+      ]
+    }
+  ]
+}

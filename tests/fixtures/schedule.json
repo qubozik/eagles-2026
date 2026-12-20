@@ -1,0 +1,277 @@
+{
+  "season": { "year": 2026, "type": 2, "name": "Regular Season" },
+  "team": { "id": "21", "abbreviation": "PHI", "displayName": "Philadelphia Eagles" },
+  "events": [
+    {
+      "id": "401900001",
+      "date": "2026-09-13T17:00Z",
+      "name": "Philadelphia Eagles at Dallas Cowboys",
+      "shortName": "PHI @ DAL",
+      "seasonType": { "id": "2", "type": 2, "name": "Regular Season", "abbreviation": "reg" },
+      "week": { "number": 1, "text": "Week 1" },
+      "timeValid": true,
+      "competitions": [
+        {
+          "id": "401900001",
+          "date": "2026-09-13T17:00Z",
+          "timeValid": true,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0:00",
+            "period": 4,
+            "type": { "id": "3", "name": "STATUS_FINAL", "state": "post", "completed": true, "description": "Final", "shortDetail": "Final" }
+          },
+          "competitors": [
+            {
+              "id": "6",
+              "type": "team",
+              "homeAway": "home",
+              "order": 0,
+              "winner": false,
+              "team": {
+                "id": "6",
+                "abbreviation": "DAL",
+                "displayName": "Dallas Cowboys",
+                "name": "Cowboys",
+                "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png", "rel": ["full", "default"] }]
+              },
+              "score": { "value": 17.0, "displayValue": "17" }
+            },
+            {
+              "id": "21",
+              "type": "team",
+              "homeAway": "away",
+              "order": 1,
+              "winner": true,
+              "team": {
+                "id": "21",
+                "abbreviation": "PHI",
+                "displayName": "Philadelphia Eagles",
+                "name": "Eagles",
+                "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png", "rel": ["full", "default"] }]
+              },
+              "score": { "value": 24.0, "displayValue": "24" }
+            }
+          ],
+          "broadcasts": [{ "names": ["FOX"], "media": { "shortName": "FOX" } }]
+        }
+      ]
+    },
+    {
+      "id": "401900002",
+      "date": "2026-09-20T20:25Z",
+      "name": "New York Giants at Philadelphia Eagles",
+      "shortName": "NYG @ PHI",
+      "seasonType": { "id": "2", "type": 2, "name": "Regular Season", "abbreviation": "reg" },
+      "week": { "number": 2, "text": "Week 2" },
+      "timeValid": true,
+      "competitions": [
+        {
+          "id": "401900002",
+          "date": "2026-09-20T20:25Z",
+          "timeValid": true,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0:00",
+            "period": 4,
+            "type": { "id": "3", "name": "STATUS_FINAL", "state": "post", "completed": true, "description": "Final", "shortDetail": "Final" }
+          },
+          "competitors": [
+            {
+              "id": "21",
+              "type": "team",
+              "homeAway": "home",
+              "order": 0,
+              "winner": false,
+              "team": {
+                "id": "21",
+                "abbreviation": "PHI",
+                "displayName": "Philadelphia Eagles",
+                "name": "Eagles",
+                "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png", "rel": ["full", "default"] }]
+              },
+              "score": { "value": 10.0, "displayValue": "10" }
+            },
+            {
+              "id": "19",
+              "type": "team",
+              "homeAway": "away",
+              "order": 1,
+              "winner": true,
+              "team": {
+                "id": "19",
+                "abbreviation": "NYG",
+                "displayName": "New York Giants",
+                "name": "Giants",
+                "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png", "rel": ["full", "default"] }]
+              },
+              "score": { "value": 20.0, "displayValue": "20" }
+            }
+          ],
+          "broadcasts": [{ "names": ["CBS"], "media": { "shortName": "CBS" } }]
+        }
+      ]
+    },
+    {
+      "id": "401900003",
+      "date": "2026-09-29T00:15Z",
+      "name": "Washington Commanders at Philadelphia Eagles",
+      "shortName": "WSH @ PHI",
+      "seasonType": { "id": "2", "type": 2, "name": "Regular Season", "abbreviation": "reg" },
+      "week": { "number": 4, "text": "Week 4" },
+      "timeValid": true,
+      "competitions": [
+        {
+          "id": "401900003",
+          "date": "2026-09-29T00:15Z",
+          "timeValid": true,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0:00",
+            "period": 4,
+            "type": { "id": "3", "name": "STATUS_FINAL", "state": "post", "completed": true, "description": "Final", "shortDetail": "Final" }
+          },
+          "competitors": [
+            {
+              "id": "21",
+              "type": "team",
+              "homeAway": "home",
+              "order": 0,
+              "winner": true,
+              "team": {
+                "id": "21",
+                "abbreviation": "PHI",
+                "displayName": "Philadelphia Eagles",
+                "name": "Eagles",
+                "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png", "rel": ["full", "default"] }]
+              },
+              "score": { "value": 31.0, "displayValue": "31" }
+            },
+            {
+              "id": "28",
+              "type": "team",
+              "homeAway": "away",
+              "order": 1,
+              "winner": false,
+              "team": {
+                "id": "28",
+                "abbreviation": "WSH",
+                "displayName": "Washington Commanders",
+                "name": "Commanders",
+                "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png", "rel": ["full", "default"] }]
+              },
+              "score": { "value": 21.0, "displayValue": "21" }
+            }
+          ],
+          "broadcasts": [{ "names": ["ESPN"], "media": { "shortName": "ESPN" } }]
+        }
+      ]
+    },
+    {
+      "id": "401900004",
+      "date": "2026-10-11T00:00Z",
+      "name": "Philadelphia Eagles at Kansas City Chiefs",
+      "shortName": "PHI @ KC",
+      "seasonType": { "id": "2", "type": 2, "name": "Regular Season", "abbreviation": "reg" },
+      "week": { "number": 5, "text": "Week 5" },
+      "timeValid": false,
+      "competitions": [
+        {
+          "id": "401900004",
+          "date": "2026-10-11T00:00Z",
+          "timeValid": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0:00",
+            "period": 0,
+            "type": { "id": "1", "name": "STATUS_SCHEDULED", "state": "pre", "completed": false, "description": "Scheduled", "shortDetail": "TBD" }
+          },
+          "competitors": [
+            {
+              "id": "12",
+              "type": "team",
+              "homeAway": "home",
+              "order": 0,
+              "team": {
+                "id": "12",
+                "abbreviation": "KC",
+                "displayName": "Kansas City Chiefs",
+                "name": "Chiefs",
+                "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png", "rel": ["full", "default"] }]
+              },
+              "score": { "value": 0.0, "displayValue": "0" }
+            },
+            {
+              "id": "21",
+              "type": "team",
+              "homeAway": "away",
+              "order": 1,
+              "team": {
+                "id": "21",
+                "abbreviation": "PHI",
+                "displayName": "Philadelphia Eagles",
+                "name": "Eagles",
+                "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png", "rel": ["full", "default"] }]
+              },
+              "score": { "value": 0.0, "displayValue": "0" }
+            }
+          ],
+          "broadcasts": [{ "names": ["NBC"], "media": { "shortName": "NBC" } }]
+        }
+      ]
+    },
+    {
+      "id": "401900005",
+      "date": "2027-01-17T18:00Z",
+      "name": "Philadelphia Eagles at Tampa Bay Buccaneers",
+      "shortName": "PHI @ TB",
+      "seasonType": { "id": "3", "type": 3, "name": "Postseason", "abbreviation": "post" },
+      "week": { "number": 1, "text": "Wild Card" },
+      "timeValid": true,
+      "competitions": [
+        {
+          "id": "401900005",
+          "date": "2027-01-17T18:00Z",
+          "timeValid": true,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0:00",
+            "period": 0,
+            "type": { "id": "1", "name": "STATUS_SCHEDULED", "state": "pre", "completed": false, "description": "Scheduled", "shortDetail": "Scheduled" }
+          },
+          "competitors": [
+            {
+              "id": "27",
+              "type": "team",
+              "homeAway": "home",
+              "order": 0,
+              "team": {
+                "id": "27",
+                "abbreviation": "TB",
+                "displayName": "Tampa Bay Buccaneers",
+                "name": "Buccaneers",
+                "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png", "rel": ["full", "default"] }]
+              },
+              "score": { "value": 0.0, "displayValue": "0" }
+            },
+            {
+              "id": "21",
+              "type": "team",
+              "homeAway": "away",
+              "order": 1,
+              "team": {
+                "id": "21",
+                "abbreviation": "PHI",
+                "displayName": "Philadelphia Eagles",
+                "name": "Eagles",
+                "logos": [{ "href": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png", "rel": ["full", "default"] }]
+              },
+              "score": { "value": 0.0, "displayValue": "0" }
+            }
+          ],
+          "broadcasts": [{ "names": ["FOX"], "media": { "shortName": "FOX" } }]
+        }
+      ]
+    }
+  ]
+}
