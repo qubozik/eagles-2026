@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { screen } from '@testing-library/react';
 import News from '../../src/pages/News.jsx';
 import newsItems from '../../src/data/news.json';
+import { formatDateOnly } from '../../src/lib/format';
 import { renderPage } from './testUtils.jsx';
 
 const sortedNews = [...newsItems].sort((a, b) => b.date.localeCompare(a.date));
@@ -25,7 +26,18 @@ describe('News page', () => {
       expect(link.textContent).toContain(sortedNews[index].headline);
     });
 
-    expect(screen.getByText(sortedNews[0].source)).toBeInTheDocument();
-    expect(screen.getByText('Dec 18, 2026')).toBeInTheDocument();
+    const sourceCounts = new Map();
+    sortedNews.forEach((item) => {
+      sourceCounts.set(item.source, (sourceCounts.get(item.source) || 0) + 1);
+    });
+    sourceCounts.forEach((count, source) => {
+      expect(
+        screen.getAllByText(source, { selector: '.news-card__meta span' }),
+      ).toHaveLength(count);
+    });
+
+    expect(
+      screen.getAllByText(formatDateOnly(sortedNews[0].date), { selector: 'time' }).length,
+    ).toBeGreaterThan(0);
   });
 });

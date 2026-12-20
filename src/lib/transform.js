@@ -164,6 +164,9 @@ function normalizeGameStatus(status) {
     return 'final';
   }
 
+  if (name === 'STATUS_POSTPONED') return 'postponed';
+  if (name === 'STATUS_CANCELED' || name === 'STATUS_CANCELLED') return 'canceled';
+
   if (
     state === 'in' ||
     name === 'STATUS_IN_PROGRESS' ||
@@ -279,7 +282,7 @@ function normalizeGame(event) {
 
   let homeScore = toNumber(homeCompetitor.score);
   let awayScore = toNumber(awayCompetitor.score);
-  if (status === 'scheduled') {
+  if (status === 'scheduled' || status === 'postponed' || status === 'canceled') {
     homeScore = null;
     awayScore = null;
   }
@@ -468,7 +471,7 @@ export function normalizeStandings(payload) {
       'winningPercentage',
       'winPercentage',
     ]);
-    if (winPct == null) winPct = games > 0 ? wins / games : 0;
+    if (winPct == null) winPct = games > 0 ? (wins + 0.5 * ties) / games : 0;
     if (winPct > 1) winPct /= 100;
 
     rows.set(key, {

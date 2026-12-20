@@ -30,7 +30,10 @@ export default function Home() {
   }, [games]);
 
   const nextGame = useMemo(
-    () => games.find((game) => game.status !== 'final') ?? null,
+    () =>
+      games.find(
+        (game) => !['final', 'postponed', 'canceled'].includes(game.status),
+      ) ?? null,
     [games],
   );
 

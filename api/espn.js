@@ -106,6 +106,7 @@ function hasUsableInjuryPayload(data) {
 
 // The league-wide site injuries feed is several megabytes. When upstream
 // ignores the team filter, keep only the Eagles group before sending it on.
+// If the Eagles have no entry, return a small empty list instead of the full feed.
 function trimInjuries(data) {
   if (!data || typeof data !== 'object') return data;
 
@@ -122,7 +123,7 @@ function trimInjuries(data) {
   if (!isGrouped) return data;
 
   const eagles = groups.filter(isEaglesGroup);
-  if (eagles.length === 0 || eagles.length === groups.length) return data;
+  if (eagles.length === groups.length) return data;
 
   return { ...data, [key]: eagles };
 }

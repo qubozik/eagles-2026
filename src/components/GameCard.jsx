@@ -44,6 +44,12 @@ export default function GameCard({ game }) {
         {game.status === 'in-progress' ? (
           <StatusBadge tone="live">Live</StatusBadge>
         ) : null}
+        {game.status === 'postponed' ? (
+          <StatusBadge tone="warning">Postponed</StatusBadge>
+        ) : null}
+        {game.status === 'canceled' ? (
+          <StatusBadge tone="neutral">Canceled</StatusBadge>
+        ) : null}
       </div>
 
       <div className="game-card__teams">
