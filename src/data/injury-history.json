@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-12-18",
+    "player": "A.J. Brown",
+    "injury": "Hamstring",
+    "status": "Questionable",
+    "gamesMissed": 0,
+    "note": "Limited in practice; listed as questionable for Week 15.",
+    "sourceUrl": "https://www.espn.com/nfl/team/injuries/_/name/phi/philadelphia-eagles"
+  },
+  {
+    "date": "2026-12-12",
+    "player": "Dallas Goedert",
+    "injury": "Knee",
+    "status": "Out",
+    "gamesMissed": 2,
+    "note": "Missed Week 14 and Week 15 after a knee injury in Week 13.",
+    "sourceUrl": "https://www.espn.com/nfl/team/injuries/_/name/phi/philadelphia-eagles"
+  },
+  {
+    "date": "2026-12-05",
+    "player": "Nakobe Dean",
+    "injury": "Ankle",
+    "status": "Out",
+    "gamesMissed": 3,
+    "note": "Sidelined for three weeks after an ankle injury in Week 12.",
+    "sourceUrl": "https://www.espn.com/nfl/team/injuries/_/name/phi/philadelphia-eagles"
+  },
+  {
+    "date": "2026-11-22",
+    "player": "Lane Johnson",
+    "injury": "Ankle",
+    "status": "Questionable",
+    "gamesMissed": 0,
+    "note": "Played through the injury in Week 11; no games missed.",
+    "sourceUrl": "https://www.espn.com/nfl/team/injuries/_/name/phi/philadelphia-eagles"
+  }
+]

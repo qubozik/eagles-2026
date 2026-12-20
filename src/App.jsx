@@ -4,6 +4,10 @@ import Header from './components/Header';
 import SectionHeading from './components/SectionHeading';
 import Home from './pages/Home';
 import Schedule from './pages/Schedule';
+import Roster from './pages/Roster';
+import Stats from './pages/Stats';
+import News from './pages/News';
+import Injuries from './pages/Injuries';
 
 function NotFound() {
   return (
@@ -31,6 +35,10 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/schedule" element={<Schedule />} />
+          <Route path="/roster" element={<Roster />} />
+          <Route path="/stats" element={<Stats />} />
+          <Route path="/news" element={<News />} />
+          <Route path="/injuries" element={<Injuries />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
